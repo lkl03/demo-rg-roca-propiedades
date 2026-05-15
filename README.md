@@ -1,2 +1,7 @@
-# demo-rg-roca-propiedades
-Demo web para RG Roca Propiedades — diseñada por eterlab.
+# RG Roca Propiedades
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
